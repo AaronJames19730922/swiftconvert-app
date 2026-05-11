@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftConvert | 影音轉檔專家</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div class="container">
+        <header>
+          <div class="logo">⚡ SwiftConvert</div>
+          <h1>影音轉檔專家</h1>
+          <p>純本地處理，隱私無憂</p>
+        </header>
+
+        <main>
+          <div id="converter-card" class="card">
+            <div id="drop-zone" class="drop-zone">
+              <div class="drop-content">
+                <div class="icon">📁</div>
+                <p>點擊或拖放 MP4 影片到這裡</p>
+                <span>支援最大 100MB 影片檔案</span>
+              </div>
+              <input type="file" id="file-input" accept="video/mp4" hidden />
+            </div>
+
+            <div id="status-section" class="status-section" style="display: none;">
+              <div class="file-info">
+                <span id="file-name">filename.mp4</span>
+                <span id="file-size">12.5 MB</span>
+              </div>
+              
+              <div class="progress-wrapper">
+                <div class="progress-bar">
+                  <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <div class="progress-text">
+                  <span id="status-text">準備中...</span>
+                  <span id="percent-text">0%</span>
+                </div>
+              </div>
+
+              <button id="convert-btn" class="btn btn-primary">開始轉為 MP3</button>
+            </div>
+
+            <div id="result-section" class="result-section" style="display: none;">
+              <div class="success-icon">✅</div>
+              <h3>轉檔完成！</h3>
+              <p>您的音檔已準備就緒</p>
+              <a id="download-link" class="btn btn-success">立即下載 MP3</a>
+              <button id="reset-btn" class="btn btn-text">再次轉檔</button>
+            </div>
+          </div>
+        </main>
+
+        <footer>
+          <p>© 2026 SwiftConvert · 您的檔案不會離開您的瀏覽器</p>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
